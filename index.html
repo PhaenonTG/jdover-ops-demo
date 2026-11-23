@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' blob:; media-src blob:; form-action 'none'; base-uri 'none'">
+  <title>J.Dover OPS · Idea Studio demo</title>
+  <link rel="stylesheet" href="./demo.css">
+  <script defer src="./demo.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast">
+    <a href="#main" class="brand">J.Dover <span>OPS</span></a>
+    <nav aria-label="Demo sections"><a href="#draft">Draft</a><a href="#review">Review</a><a href="#activity">Activity</a></nav>
+  </header>
+  <main id="main">
+    <p class="demo-notice">Public demo · Synthetic project · Changes stay in this browser. Use sample content only.</p>
+    <section class="hero" aria-labelledby="studio-title">
+      <div class="hero-copy"><h1 id="studio-title">Idea Studio</h1><p>Take an idea from first thought to creative review.</p><a href="#draft" class="action">Open sample draft</a></div>
+    </section>
+    <div class="columns">
+      <section id="draft" class="panel">
+        <h2>Studio conversation</h2>
+        <ol id="conversation" class="conversation" aria-label="Sample conversation"></ol>
+        <form id="capture">
+          <label for="idea">Add a sample idea</label>
+          <textarea id="idea" maxlength="400" rows="3" required placeholder="Try a different opening shot…"></textarea>
+          <div class="actions"><button class="primary" type="submit">Save message</button><button id="brainstorm" type="button">Explore sample directions</button></div>
+        </form>
+        <details>
+          <summary>Reference and media preview</summary>
+          <form id="reference">
+            <label for="source">Sample reference URL</label>
+            <input id="source" type="url" required maxlength="300" placeholder="https://example.org/reference">
+            <button type="submit">Save reference</button>
+          </form>
+          <p id="reference-list"></p>
+          <label for="media">Preview an image or clip from this device</label>
+          <input id="media" type="file" accept="image/*,video/*" aria-describedby="media-note">
+          <p id="media-note">The file is available for this preview only and never leaves this page.</p>
+          <div id="preview"></div>
+        </details>
+      </section>
+      <section id="review" class="panel">
+        <h2>Proposal review</h2>
+        <label for="brief">Sample proposal brief</label>
+        <textarea id="brief" rows="7" maxlength="1200"></textarea>
+        <p id="revision"></p>
+        <div class="actions"><button id="submit" class="primary" type="button">Submit sample revision</button><button id="approve" type="button">Record creative approval</button><button id="export" type="button">Export sample</button></div>
+        <p class="hint">Creative approval in this demo records a sample review outcome.</p>
+      </section>
+    </div>
+    <section class="panel" id="activity"><h2>Activity</h2><ol id="updates"></ol></section>
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+  </main>
+  <footer><span>J.Dover OPS</span><button id="reset" type="button">Reset sample</button></footer>
+</body>
+</html>
